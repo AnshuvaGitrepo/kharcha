@@ -28,9 +28,9 @@
 | File | What it is | Notes |
 | --- | --- | --- |
 | [`Kharcha-v1.3.0.apk`](https://github.com/AnshuvaGitrepo/kharcha/releases/latest) | The app, for Android 7 to 16 | Signed with the same key as every earlier version, so it installs over them and keeps your data. |
-| [`Kharcha User Guide v1.3.0.pdf`](https://github.com/AnshuvaGitrepo/kharcha/releases/latest) | Step-by-step guide, 24 pages | Every screen, with screenshots. |
-| [`Kharcha Security and Privacy Report v1.3.0.pdf`](https://github.com/AnshuvaGitrepo/kharcha/releases/latest) | Security and privacy report, 13 pages | Every permission and connection, and how to check them yourself. |
-| [`Kharcha Video Tutorial v1.3.0.mp4`](https://github.com/AnshuvaGitrepo/kharcha/releases/latest) | Video tutorial, 4 min 22 s | 19 short steps. |
+| [`Kharcha-User-Guide-v1.3.0.pdf`](https://github.com/AnshuvaGitrepo/kharcha/releases/latest) | Step-by-step guide, 24 pages | Every screen, with screenshots. |
+| [`Kharcha-Security-and-Privacy-Report-v1.3.0.pdf`](https://github.com/AnshuvaGitrepo/kharcha/releases/latest) | Security and privacy report, 13 pages | Every permission and connection, and how to check them yourself. |
+| [`Kharcha-Video-Tutorial-v1.3.0.mp4`](https://github.com/AnshuvaGitrepo/kharcha/releases/latest) | Video tutorial, 4 min 22 s | 19 short steps. |
 | [`SHA256SUMS.txt`](https://github.com/AnshuvaGitrepo/kharcha/releases/latest) | Checksums of all files | The in-app updater checks the APK against this list. |
 
 ## Features
