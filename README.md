@@ -124,7 +124,8 @@ bash android/build.sh                         # aapt2 → javac → d8 → zipal
 - `verify7.py`: 143 of 143 checks passed. They cover upgrading old data, the keypad maths, editing and undo, filters, budgets, recurring bills, cards and UPI, backups, PIN storage, Offline mode, and the update screens with a mocked updater. Release notes can't inject code.
 - `netaudit.py`: 6 of 6 network checks passed. There's no update traffic unless you ask, none at all in Offline mode, and the page itself makes no requests.
 - The APK is built, signed with the release key, zip-aligned, and verified with `apksigner` (v2 and v3 schemes).
-- **Not tested yet:** these tests run the app screens in Chromium with a mocked Android side. The native Java code (the GitHub download, checksum and signature checks, and Android's installer) is compiled and reviewed, but it hasn't been run on a physical phone yet.
+- **Real-phone update test:** passed on a physical phone. Kharcha 1.3.0 found 1.3.1 under *Check for updates*, downloaded and checked it, and Android installed it. All data was kept, and About showed 1.3.1.
+- **Limits:** the automated tests run the app screens in Chromium with a mocked Android side. The real-phone test covered the normal update path on one phone. The refusal paths (wrong checksum, wrong signing key, an older version) are checked in code but haven't been triggered on a phone.
 
 ## Privacy and security
 
