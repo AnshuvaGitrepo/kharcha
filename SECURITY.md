@@ -1,6 +1,6 @@
-# Security & privacy (v1.3.0)
+# Security & privacy (v1.3.0 and v1.3.1)
 
-Full details with test evidence (v1.2.7): `release/v1.2.7/Kharcha Security and Privacy Report v1.2.7.pdf`. The v1.3.0 report adds the update check described below.
+Full details with test evidence: the *Kharcha Security and Privacy Report* PDF attached to each [GitHub release](https://github.com/AnshuvaGitrepo/kharcha/releases). Version 1.3.1 has the same code as 1.3.0 (only the version number changed), so the 1.3.0 report applies to both.
 
 ## What leaves the phone
 | Connection | When | What is sent |
