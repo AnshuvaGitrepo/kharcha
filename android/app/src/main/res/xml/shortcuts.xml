@@ -1,0 +1,7 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="add_expense" android:enabled="true" android:icon="@mipmap/ic_shortcut_add"
+        android:shortcutShortLabel="@string/sc_add_short" android:shortcutLongLabel="@string/sc_add_long">
+        <intent android:action="android.intent.action.VIEW" android:data="kharcha://add"
+            android:targetPackage="com.anshuva.kharcha" android:targetClass="com.anshuva.kharcha.MainActivity"/>
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,12 @@
+# never commit signing material
+*.jks
+*.keystore
+KEY-INFO.txt
+# build outputs and release binaries (upload these as GitHub Release assets)
+android/build/
+*.apk
+*.tmp.mp4
+release/
+build/
+__pycache__/
+*.idsig

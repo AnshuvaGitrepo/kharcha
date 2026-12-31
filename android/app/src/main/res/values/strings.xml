@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Kharcha</string>
+    <string name="sc_add_short">Add expense</string>
+    <string name="sc_add_long">Add an expense</string>
+</resources>
