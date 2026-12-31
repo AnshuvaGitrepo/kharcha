@@ -2,6 +2,8 @@ import os, sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve()
 import asyncio, json
 from playwright.async_api import async_playwright
 URL = INDEX_URL
+import re as _re
+VER = _re.search(r'versionName="([^"]+)"', (ROOT / 'android' / 'app' / 'src' / 'main' / 'AndroidManifest.xml').read_text(encoding='utf-8')).group(1)
 MOCK = """window.__calls=[];window.Android={canBiometric:()=>true,biometric:(t,s)=>{__calls.push(['bio',t]);setTimeout(()=>onBio(window.__bioOk!==false,''),60)},vibrate(){},
 setBars(d){__calls.push(['bars',d])},setSecure(v){__calls.push(['secure',v])},shareText(t){__calls.push(['share',t])},
 saveFile(n,c,m){__calls.push(['save',n,c,m]);return 'Downloads/Kharcha/'+n},setReminder(on,h,m){__calls.push(['remind',on,h,m]);return true},
@@ -301,7 +303,7 @@ async def main():
         await E("closeSheet()")
         # ---- 16b. In-app updates (v1.3.0), with a mocked native updater ----
         await E("closeSheet();D.settings.offline=false;save()")
-        check('app version is 1.3.0', await E("APP_VER") == '1.3.0')
+        check('app version matches the manifest', await E("APP_VER") == VER, VER)
         check('weekly update check is off by default', await E("blank().settings.updAuto===false"))
         # read the toast in the same step: a later toast from an earlier action could replace it
         check('no native updater: friendly message, no crash', 'Android app' in await E("checkUpdate(true);$('toastMsg').textContent"))
@@ -338,7 +340,7 @@ async def main():
         await E("closeSheet();UPD.st='idle';window.__updFail='net';checkUpdate(false)"); await W(150)
         check('automatic check stays silent on errors', await E("!$('sheet').classList.contains('on')&&UPD.st==='idle'"))
         await E("D.settings.lastVer='1.2.7';updStartup()"); await W(50)
-        check('version after update is remembered', await E("D.settings.lastVer==='1.3.0'"))
+        check('version after update is remembered', await E("D.settings.lastVer") == VER)
         await E("openSub('settings')"); check('Settings shows Check for updates and weekly toggle', 'Check for updates' in await E("$('v-sub').innerText") and 'Check weekly' in await E("$('v-sub').innerText"))
         await E("window.__updFail=null")
 

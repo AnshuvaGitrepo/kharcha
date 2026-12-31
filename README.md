@@ -27,7 +27,7 @@
 
 | File | What it is | Notes |
 | --- | --- | --- |
-| [`Kharcha-v1.3.0.apk`](https://github.com/AnshuvaGitrepo/kharcha/releases/latest) | The app, for Android 7 to 16 | Signed with the same key as every earlier version, so it installs over them and keeps your data. |
+| [`Kharcha-v1.3.1.apk`](https://github.com/AnshuvaGitrepo/kharcha/releases/latest) | The app, for Android 7 to 16 | Signed with the same key as every earlier version, so it installs over them and keeps your data. |
 | [`Kharcha-User-Guide-v1.3.0.pdf`](https://github.com/AnshuvaGitrepo/kharcha/releases/latest) | Step-by-step guide, 24 pages | Every screen, with screenshots. |
 | [`Kharcha-Security-and-Privacy-Report-v1.3.0.pdf`](https://github.com/AnshuvaGitrepo/kharcha/releases/latest) | Security and privacy report, 13 pages | Every permission and connection, and how to check them yourself. |
 | [`Kharcha-Video-Tutorial-v1.3.0.mp4`](https://github.com/AnshuvaGitrepo/kharcha/releases/latest) | Video tutorial, 4 min 22 s | 19 short steps. |
@@ -86,14 +86,14 @@
 
 ## Install
 
-1. Download `Kharcha-v1.3.0.apk` from the [latest release](https://github.com/AnshuvaGitrepo/kharcha/releases/latest) on your phone.
+1. Download `Kharcha-v1.3.1.apk` from the [latest release](https://github.com/AnshuvaGitrepo/kharcha/releases/latest) on your phone.
 2. Open it. If Android asks, allow installs from that app (your browser or Files), then tap **Install**.
 3. If Play Protect says "Unsafe app blocked", tap **More details**, then **Install anyway**. This message is normal for apps that don't come from the Play Store.
 4. Already have an older Kharcha? Install on top of it. **Never uninstall first**, because that deletes your data.
 
 **Updating later:** from 1.3.0 on, open **More › Settings & security › Check for updates**. The first time, Android asks you to allow "Install unknown apps" for Kharcha.
 
-To check the file yourself: `sha256sum Kharcha-v1.3.0.apk` must match `SHA256SUMS.txt`, and `apksigner verify --print-certs` must show certificate SHA-256 `c5f5601cb0091512964e5e8f0d7567586d2419caed310e36c3ebd94e0e650261`.
+To check the file yourself: `sha256sum Kharcha-v1.3.1.apk` must match `SHA256SUMS.txt`, and `apksigner verify --print-certs` must show certificate SHA-256 `c5f5601cb0091512964e5e8f0d7567586d2419caed310e36c3ebd94e0e650261`.
 
 ## Build from source
 
@@ -148,6 +148,7 @@ bash android/build.sh                         # aapt2 → javac → d8 → zipal
 
 | Version | Changes |
 | --- | --- |
+| 1.3.1 | Test release for the in-app updater (no feature changes); guides from 1.3.0 still apply |
 | 1.3.0 | In-app updates from GitHub Releases, checked before install; optional weekly check; new install permission |
 | 1.2.7 | Selected chip scrolls into view; video tutorial with a Cards and UPI chapter |
 | 1.2.6 | Cards and UPI: save cards and UPI IDs by nickname and last 4 digits, "Paid with" insights |

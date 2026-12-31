@@ -2,6 +2,10 @@
 
 All versions are signed with the same key (certificate SHA-256 `c5f5601cb0091512964e5e8f0d7567586d2419caed310e36c3ebd94e0e650261`), so each installs over the previous one without losing data.
 
+## 1.3.1 — versionCode 12
+- Test release for the in-app updater: install 1.3.0, then update to 1.3.1 from **Settings › Check for updates**. No feature changes.
+- The User Guide, Security Report and video for 1.3.0 still apply.
+
 ## 1.3.0 — versionCode 11
 - **In-app updates**: Settings › App updates › *Check for updates* (also in About). Reads the latest GitHub Release, downloads the APK inside the app with progress, and checks it before installing: SHA-256 must match `SHA256SUMS.txt`, the package must be Kharcha, the version must be newer, and the signing key must be the same. Then Android's own installer opens and you tap **Update**. Your data is kept.
 - First update only: Android asks you to allow "Install unknown apps" for Kharcha
