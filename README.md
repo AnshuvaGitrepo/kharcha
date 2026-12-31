@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/AnshuvaGitrepo/kharcha/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/AnshuvaGitrepo/kharcha?color=0e5c4a"></a>
+  <a href="https://github.com/AnshuvaGitrepo/kharcha/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/AnshuvaGitrepo/kharcha/total?color=0e5c4a&label=downloads"></a>
   <img alt="Android 7 to 16" src="https://img.shields.io/badge/Android-7%20to%2016-0e5c4a">
   <img alt="Tests" src="https://img.shields.io/badge/tests-143%2F143-2e7d32">
   <img alt="Network audit" src="https://img.shields.io/badge/network%20audit-6%2F6-2e7d32">
